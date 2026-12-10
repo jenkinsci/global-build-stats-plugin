@@ -204,7 +204,7 @@
                 <td class="jenkins-table__cell--tight">
                   <j:if test="${jobResult.buildAccessible}">
                     <div class="jenkins-table__cell__button-wrapper">
-                      <a href="${rootURL}/${jobResult.jobUrl}${jobResult.buildNumber}/console" class="jenkins-table__button">
+                      <a href="${rootURL}/${jobResult.jobUrl}${jobResult.buildNumber}/console" class="jenkins-button jenkins-button--tertiary">
                         <l:icon src="symbol-terminal"/>
                       </a>
                     </div>
